@@ -1,0 +1,9 @@
+# Local 4K master of the recipe video (56 MB). The site uses the compressed
+# honeyandnutsmeat.mp4 instead; keep the master off GitHub.
+honeyandnutsmeat-original-4k.mp4
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

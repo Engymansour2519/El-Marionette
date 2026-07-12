@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="موزة لحم بصوص الرمان - المقادير وطريقة التحضير خطوة بخطوة من مطبخ الماريونيت." />
+  <title>موزة لحم بصوص الرمان | الماريونيت</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Reem+Kufi:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Shared brand theme + page behaviour for all dish pages -->
+  <script src="dish-page.js"></script>
+  <link rel="stylesheet" href="dish-page.css" />
+</head>
+
+<body class="font-cairo">
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar" class="nav-glass fixed top-0 right-0 left-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 flex-shrink-0 group">
+        <div class="relative w-10 h-10">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+            <circle cx="20" cy="8" r="4" stroke="#c2a278" stroke-width="1.5" />
+            <line x1="20" y1="12" x2="20" y2="20" stroke="#c2a278" stroke-width="1.2" />
+            <line x1="20" y1="16" x2="12" y2="22" stroke="#c2a278" stroke-width="1" />
+            <line x1="20" y1="16" x2="28" y2="22" stroke="#c2a278" stroke-width="1" />
+            <line x1="20" y1="20" x2="14" y2="30" stroke="#c2a278" stroke-width="1" />
+            <line x1="20" y1="20" x2="26" y2="30" stroke="#c2a278" stroke-width="1" />
+            <circle cx="12" cy="22" r="2" fill="#c2a278" opacity="0.7" />
+            <circle cx="28" cy="22" r="2" fill="#c2a278" opacity="0.7" />
+            <circle cx="14" cy="30" r="2" fill="#c2a278" opacity="0.6" />
+            <circle cx="26" cy="30" r="2" fill="#c2a278" opacity="0.6" />
+            <line x1="8" y1="2" x2="20" y2="8" stroke="#c2a278" stroke-width="0.8" stroke-dasharray="2" />
+            <line x1="32" y1="2" x2="20" y2="8" stroke="#c2a278" stroke-width="0.8" stroke-dasharray="2" />
+          </svg>
+        </div>
+        <div class="flex flex-col leading-tight">
+          <span class="font-reem text-brand-gold text-lg font-bold tracking-wide">الماريونيت</span>
+          <span class="text-brand-gold3 text-[9px] tracking-widest uppercase font-light">AL MARIONETTE</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 flex-1 justify-center" aria-label="القائمة الرئيسية">
+        <a href="index.html#home" class="nav-link text-white/80 text-sm font-medium hover:text-brand-gold transition-colors">الرئيسية</a>
+        <a href="index.html#about" class="nav-link text-white/80 text-sm font-medium hover:text-brand-gold transition-colors">من نحن</a>
+        <a href="menu.html" class="nav-link active text-brand-gold text-sm font-medium hover:text-brand-gold2 transition-colors">قائمة الأطباق</a>
+        <a href="index.html#video" class="nav-link text-white/80 text-sm font-medium hover:text-brand-gold transition-colors">وصفاتنا</a>
+        <a href="index.html#contact" class="nav-link text-white/80 text-sm font-medium hover:text-brand-gold transition-colors">اتصل بنا</a>
+      </nav>
+
+      <div class="flex items-center gap-3 flex-shrink-0">
+        <a href="menu.html" class="btn-cream hidden sm:inline-flex items-center gap-2 px-5 py-2 text-sm font-bold border border-brand-gold/30">
+          <i class="fa-solid fa-arrow-right text-xs"></i>
+          كل الأطباق
+        </a>
+        <button id="mobile-menu-btn" class="lg:hidden text-brand-gold text-xl p-2" aria-label="فتح القائمة">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="lg:hidden hidden border-t border-brand-gold/10 bg-brand-darker/95">
+      <nav class="flex flex-col p-4 gap-2">
+        <a href="index.html#home" class="text-white/80 text-sm py-2 px-4 rounded hover:bg-brand-gold/10 hover:text-brand-gold">الرئيسية</a>
+        <a href="index.html#about" class="text-white/80 text-sm py-2 px-4 rounded hover:bg-brand-gold/10 hover:text-brand-gold">من نحن</a>
+        <a href="menu.html" class="text-brand-gold text-sm py-2 px-4 rounded bg-brand-gold/10">قائمة الأطباق</a>
+        <a href="index.html#contact" class="text-white/80 text-sm py-2 px-4 rounded hover:bg-brand-gold/10 hover:text-brand-gold">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- ===== DISH HERO ===== -->
+  <section class="dish-hero relative overflow-hidden pt-28 pb-14">
+    <div class="geo-overlay"></div>
+    <div class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-gold/40 to-transparent"></div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <nav aria-label="مسار التنقل" class="flex items-center gap-2 text-xs text-white/40 mb-6 justify-end">
+        <a href="index.html" class="hover:text-brand-gold transition-colors">الرئيسية</a>
+        <i class="fa-solid fa-chevron-left text-[8px]"></i>
+        <a href="menu.html" class="hover:text-brand-gold transition-colors">قائمة الأطباق</a>
+        <i class="fa-solid fa-chevron-left text-[8px]"></i>
+        <span class="text-brand-gold">موزة لحم بصوص الرمان</span>
+      </nav>
+
+      <div class="flex flex-col lg:flex-row items-center gap-10">
+
+        <div class="w-full lg:w-[45%] order-1 lg:order-2">
+          <div class="relative rounded-2xl overflow-hidden shadow-gold-lg" style="aspect-ratio:4/3;">
+            <img src="doopflowers.png" alt="موزة لحم بصوص الرمان" class="img-cover" />
+            <div class="absolute inset-0 rounded-2xl border border-brand-gold/25 pointer-events-none"></div>
+          </div>
+        </div>
+
+        <div class="w-full lg:w-[55%] order-2 lg:order-1 text-right">
+          <span class="inline-block bg-brand-burgundy/90 text-white text-[11px] font-bold px-3 py-1 rounded-full mb-4">
+            طبق التوقيع
+          </span>
+
+          <h1 class="font-reem text-white font-bold leading-tight mb-4" style="font-size:clamp(1.8rem,4.5vw,3rem);">
+            موزة لحم <span class="text-gold-gradient">بصوص الرمان</span>
+          </h1>
+
+          <div class="flex items-center justify-end gap-3 mb-5">
+            <div class="h-px flex-1 max-w-20 bg-gradient-to-l from-brand-gold/60 to-transparent"></div>
+            <span class="text-brand-gold text-lg">⁕</span>
+          </div>
+
+          <p class="text-white/60 leading-relaxed text-sm mb-8">
+            موزة لحم تُطهى ببطء حتى تنفصل عن العظم بلمسة الشوكة، مغمورة في صوص دبس الرمان
+            والمشمش — حموضة لامعة توازن دسم اللحم، وتُزيَّن بحبوب الرمان الطازجة.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 justify-end">
+            <span class="meta-chip"><i class="fa-regular fa-clock"></i> ٣ ساعات</span>
+            <span class="meta-chip"><i class="fa-solid fa-users"></i> يكفي ٤ أشخاص</span>
+            <span class="meta-chip"><i class="fa-solid fa-fire"></i> يحتاج صبراً</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== VIDEO (not filmed yet) ===== -->
+  <section class="bg-brand-cream2 py-16 relative overflow-hidden">
+    <div class="max-w-5xl mx-auto px-6 relative z-10">
+
+      <div class="text-center mb-8">
+        <h2 class="font-reem text-brand-dark font-bold text-2xl mb-2">فيديو التحضير</h2>
+        <div class="wing-deco text-brand-gold3 text-sm">جاري التصوير في مطبخنا</div>
+      </div>
+
+      <div class="relative rounded-2xl overflow-hidden shadow-card" style="aspect-ratio:16/9;">
+        <img src="doopflowers.png" alt="موزة لحم بصوص الرمان" class="img-cover" />
+        <div class="video-soon">
+          <span class="icon-ring"><i class="fa-solid fa-video"></i></span>
+          <span class="label">قريباً</span>
+          <span class="note">سيُنشر فيديو الخطوات كاملاً قريباً — تابع الوصفة المكتوبة بالأسفل</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== RECIPE ===== -->
+  <main class="bg-brand-cream py-16 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-[0.025] pointer-events-none select-none flex items-center justify-center">
+      <span class="font-reem text-brand-dark" style="font-size:15rem; transform:rotate(-10deg);">الماريونيت</span>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+
+        <!-- Ingredients -->
+        <aside class="lg:col-span-2">
+          <div class="bg-white rounded-2xl shadow-card border border-brand-gold/10 p-6 lg:sticky lg:top-24">
+            <h2 class="font-reem font-bold text-brand-dark text-lg mb-5 flex items-center gap-2">
+              <span class="w-5 h-5 rounded-full bg-brand-gold/20 flex items-center justify-center">
+                <span class="w-2 h-2 rounded-full bg-brand-gold"></span>
+              </span>
+              المقادير
+            </h2>
+            <div>
+              <div class="ingredient-row">٤ قطع موزة لحم ضاني</div>
+              <div class="ingredient-row">نصف كوب دبس رمان</div>
+              <div class="ingredient-row">١ كوب مشمش مجفف</div>
+              <div class="ingredient-row">٢ بصلة حمراء</div>
+              <div class="ingredient-row">٥ فصوص ثوم</div>
+              <div class="ingredient-row">٣ أكواب مرق لحم</div>
+              <div class="ingredient-row">ملعقة زبدة</div>
+              <div class="ingredient-row">بهارات مشكلة + ورق لورا</div>
+              <div class="ingredient-row">حبوب رمان طازجة للتزيين</div>
+              <div class="ingredient-row">ملح وفلفل أسود</div>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-brand-gold/15">
+              <p class="text-[11px] text-brand-gold3 font-bold mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-lightbulb"></i> سر الشيف
+              </p>
+              <p class="text-xs text-brand-dark/60 leading-relaxed">
+                لا تتعجّل التحمير — القشرة البنية على الموزة هي مصدر عمق اللون والنكهة في الصوص النهائي.
+              </p>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Method -->
+        <div class="lg:col-span-3">
+          <div class="bg-white rounded-2xl shadow-card border border-brand-gold/10 p-6 md:p-8">
+            <h2 class="font-reem font-bold text-brand-dark text-lg mb-6 flex items-center gap-2">
+              <span class="w-5 h-5 rounded-full bg-brand-burgundy/20 flex items-center justify-center">
+                <span class="w-2 h-2 rounded-full bg-brand-burgundy"></span>
+              </span>
+              طريقة التحضير
+            </h2>
+
+            <ol class="steps">
+              <li>
+                <h3>تجفيف وتتبيل الموزة</h3>
+                <p>جفّف قطع الموزة جيداً بمنشفة ورقية ثم تبّلها بالملح والفلفل والبهارات — اللحم الجاف هو وحده الذي يتحمر.</p>
+              </li>
+              <li>
+                <h3>التحمير في الزبدة</h3>
+                <p>حمّر الموزة في الزبدة على نار متوسطة حتى تكتسب قشرة بنية عميقة من كل الجهات، ثم ارفعها جانباً.</p>
+              </li>
+              <li>
+                <h3>أساس الصوص</h3>
+                <p>في نفس الحلة، قلّب البصل الأحمر والثوم حتى يذبلا ويلتقطا ما علق في القاع من نكهة اللحم.</p>
+              </li>
+              <li>
+                <h3>دبس الرمان والمرق</h3>
+                <p>أضف دبس الرمان والمرق وورق اللورا، وأعد الموزة إلى الحلة حتى يغمرها السائل إلى ثلاثة أرباعها.</p>
+              </li>
+              <li>
+                <h3>الطهي البطيء</h3>
+                <p>غطِّ الحلة واتركها على نار هادئة (أو في الفرن على ١٥٠ درجة) لمدة ساعتين ونصف، مع إضافة المشمش في آخر نصف ساعة.</p>
+              </li>
+              <li>
+                <h3>تكثيف الصوص والتقديم</h3>
+                <p>ارفع اللحم واترك الصوص على نار عالية حتى يتكثف ويلمع، ثم اسكبه فوق الموزة وزيّنها بحبوب الرمان.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- Other dishes -->
+      <div class="mt-16 pt-10 border-t border-brand-gold/15">
+        <h2 class="font-reem text-brand-dark font-bold text-xl mb-6 text-center">أطباق أخرى من التوقيع</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+          <a href="dish-fruity-meat.html" class="other-dish">
+            <img src="fruitymeat.png" alt="لحم بالفرن معطر بالفواكه" class="img-cover" />
+            <span>لحم بالفرن معطر بالفواكه</span>
+          </a>
+          <a href="dish-honey-tagine.html" class="other-dish">
+            <img src="honeyandnutsmeat.png" alt="طاجن لحم بالعسل والمكسرات" class="img-cover" />
+            <span>طاجن لحم بالعسل والمكسرات</span>
+          </a>
+          <a href="dish-grape-grill.html" class="other-dish">
+            <img src="grapegrilledmeat.png" alt="مشاوي على الفحم بدبس العنب" class="img-cover" />
+            <span>مشاوي على الفحم بدبس العنب</span>
+          </a>
+        </div>
+
+        <div class="text-center mt-10">
+          <a href="menu.html" class="btn-burgundy inline-flex items-center gap-3 px-10 py-4 rounded-full font-bold">
+            <i class="fa-solid fa-utensils text-sm"></i>
+            العودة إلى القائمة
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-brand-darker relative overflow-hidden">
+    <div class="geo-overlay"></div>
+    <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-gold/30 to-transparent"></div>
+    <div class="max-w-7xl mx-auto px-6 py-12 relative z-10 text-center">
+      <span class="font-reem text-brand-gold text-xl font-bold block mb-2">الماريونيت</span>
+      <p class="font-amiri text-brand-gold/70 italic mb-6">تراث يتجدد بروح مصرية</p>
+      <div class="flex items-center gap-3 justify-center mb-8">
+        <a href="https://www.instagram.com/engyahmed22_/" target="_blank" rel="noopener noreferrer"
+          class="social-circle" aria-label="إنستغرام"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.facebook.com/share/17fv7112N9/" target="_blank" rel="noopener noreferrer"
+          class="social-circle" aria-label="فيسبوك"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-6 mb-8">
+        <a href="index.html" class="footer-link">الرئيسية</a>
+        <a href="menu.html" class="footer-link">قائمة الأطباق</a>
+        <a href="mailto:info@almarionette.com" class="footer-link">info@almarionette.com</a>
+      </div>
+      <p class="text-brand-gold/40 text-xs">جميع الحقوق محفوظة &copy; 2023 الماريونيت</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

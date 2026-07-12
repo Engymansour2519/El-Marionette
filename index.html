@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="الماريونيت - مطعم مصري تراثي يقدم أشهى الأطباق التراثية بروح مصرية أصيلة ونكهات غنية تحكي قصصاً من الماضي." />
+  <meta name="keywords" content="الماريونيت, مطعم مصري, أكل مصري, تراث, طاجن, لحم بالفرن, مشاوي" />
+  <title>الماريونيت | AL MARIONETTE – تراث يتجدد بروح مصرية</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Reem+Kufi:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand-dark': '#160c07',
+            'brand-darker': '#0e0804',
+            'brand-mid': '#1f1008',
+            'brand-cream': '#faf6f0',
+            'brand-cream2': '#f2ead8',
+            'brand-gold': '#c2a278',
+            'brand-gold2': '#d4b896',
+            'brand-gold3': '#a07850',
+            'brand-burgundy': '#531611',
+            'brand-burg2': '#6b1e18',
+            'brand-burg3': '#3d0f0b',
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            amiri: ['Amiri', 'serif'],
+            reem: ['Reem Kufi', 'sans-serif'],
+          },
+          backgroundImage: {
+            'geo-pattern': "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23c2a278' stroke-width='0.3' opacity='0.15'%3E%3Cpolygon points='30,2 58,18 58,42 30,58 2,42 2,18'/%3E%3Cpolygon points='30,10 50,22 50,38 30,50 10,38 10,22'/%3E%3Cline x1='30' y1='2' x2='30' y2='58'/%3E%3Cline x1='2' y1='18' x2='58' y2='42'/%3E%3Cline x1='2' y1='42' x2='58' y2='18'/%3E%3C/g%3E%3C/svg%3E\")",
+          },
+          boxShadow: {
+            'gold': '0 0 30px rgba(194, 162, 120, 0.2)',
+            'gold-lg': '0 0 60px rgba(194, 162, 120, 0.3)',
+            'card': '0 8px 40px rgba(22, 12, 7, 0.12)',
+            'card-hover': '0 20px 60px rgba(22, 12, 7, 0.22)',
+          },
+          keyframes: {
+            'fade-in-up': {
+              '0%': { opacity: '0', transform: 'translateY(30px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            'float': {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-8px)' },
+            },
+            'pulse-gold': {
+              '0%, 100%': { boxShadow: '0 0 0 0 rgba(194,162,120,0.4)' },
+              '50%': { boxShadow: '0 0 0 12px rgba(194,162,120,0)' },
+            },
+            'shimmer': {
+              '0%': { backgroundPosition: '-200% center' },
+              '100%': { backgroundPosition: '200% center' },
+            },
+            'spin-slow': {
+              '0%': { transform: 'rotate(0deg)' },
+              '100%': { transform: 'rotate(360deg)' },
+            },
+          },
+          animation: {
+            'fade-in-up': 'fade-in-up 0.7s ease-out forwards',
+            'float': 'float 3s ease-in-out infinite',
+            'pulse-gold': 'pulse-gold 2s ease-in-out infinite',
+            'shimmer': 'shimmer 2.5s linear infinite',
+            'spin-slow': 'spin-slow 8s linear infinite',
+          },
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* ===== GLOBAL RESET & BASE ===== */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #faf6f0;
+      color: #160c07;
+      overflow-x: hidden;
+    }
+
+    /* ===== SCROLLBAR ===== */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #160c07;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #c2a278;
+      border-radius: 3px;
+    }
+
+    /* ===== GEOMETRIC PATTERN OVERLAY ===== */
+    .geo-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        repeating-linear-gradient(45deg, transparent, transparent 30px, rgba(194, 162, 120, 0.03) 30px, rgba(194, 162, 120, 0.03) 31px),
+        repeating-linear-gradient(-45deg, transparent, transparent 30px, rgba(194, 162, 120, 0.03) 30px, rgba(194, 162, 120, 0.03) 31px);
+    }
+
+    /* ===== CORNER ORNAMENTS ===== */
+    .corner-ornament::before,
+    .corner-ornament::after {
+      content: '';
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M0,0 L40,0 L40,5 L5,5 L5,40 L0,40 Z' fill='%23c2a278' opacity='0.25'/%3E%3Cpath d='M0,0 L20,0 L20,2 L2,2 L2,20 L0,20 Z' fill='%23c2a278' opacity='0.35'/%3E%3Ccircle cx='8' cy='8' r='3' fill='%23c2a278' opacity='0.3'/%3E%3C/svg%3E");
+      background-size: contain;
+      background-repeat: no-repeat;
+      pointer-events: none;
+    }
+
+    .corner-ornament::before {
+      top: 0;
+      right: 0;
+      transform: rotate(0deg);
+    }
+
+    .corner-ornament::after {
+      bottom: 0;
+      left: 0;
+      transform: rotate(180deg);
+    }
+
+    /* ===== GOLD GRADIENT TEXT ===== */
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #d4b896 0%, #c2a278 40%, #a07850 70%, #c2a278 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* ===== NAV GLASSMORPHISM ===== */
+    .nav-glass {
+      background: rgba(22, 12, 7, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(194, 162, 120, 0.18);
+    }
+
+    .nav-glass.scrolled {
+      background: rgba(14, 8, 4, 0.95);
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    /* ===== HERO ===== */
+    .hero-bg {
+      background: radial-gradient(ellipse at 70% 50%, #2a1208 0%, #160c07 40%, #0e0804 100%);
+    }
+
+    .hero-vignette {
+      background: radial-gradient(ellipse at center, transparent 30%, rgba(14, 8, 4, 0.7) 100%);
+    }
+
+    /* ===== SECTION DIVIDER ===== */
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .section-divider::before,
+    .section-divider::after {
+      content: '';
+      flex: 1;
+      max-width: 120px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #c2a278, transparent);
+    }
+
+    /* ===== CARD HOVER ===== */
+    .dish-card {
+      background: #fff;
+      border: 1px solid rgba(194, 162, 120, 0.15);
+      transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    .dish-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 24px 60px rgba(22, 12, 7, 0.18);
+      border-color: rgba(194, 162, 120, 0.4);
+    }
+
+    .dish-card:hover .dish-img {
+      transform: scale(1.05);
+    }
+
+    .dish-img {
+      transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    /* ===== CAROUSEL ===== */
+    .carousel-track {
+      transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    .carousel-dot {
+      width: 8px;
+      height: 8px;
+      background: rgba(194, 162, 120, 0.4);
+      border-radius: 50%;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .carousel-dot.active {
+      background: #c2a278;
+      width: 24px;
+      border-radius: 4px;
+    }
+
+    /* ===== FEATURE ICONS ===== */
+    .feature-icon-wrap {
+      width: 72px;
+      height: 72px;
+      border: 1px solid rgba(194, 162, 120, 0.35);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    .feature-icon-wrap::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 1px solid rgba(194, 162, 120, 0.12);
+    }
+
+    .feature-col:hover .feature-icon-wrap {
+      border-color: rgba(194, 162, 120, 0.7);
+      box-shadow: 0 0 24px rgba(194, 162, 120, 0.2);
+      transform: scale(1.05);
+    }
+
+    /* ===== VIDEO PLAY BUTTON ===== */
+    .play-btn {
+      width: 72px;
+      height: 72px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    }
+
+    .play-btn:hover {
+      transform: scale(1.12);
+      box-shadow: 0 12px 48px rgba(0, 0, 0, 0.4);
+    }
+
+    .play-btn::before {
+      content: '';
+      position: absolute;
+      width: 90px;
+      height: 90px;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      animation: pulse-gold 2s ease-in-out infinite;
+    }
+
+    /* ===== CTA BUTTONS ===== */
+    .btn-burgundy {
+      background: linear-gradient(135deg, #6b1e18, #531611, #3d0f0b);
+      border: 1px solid rgba(194, 162, 120, 0.2);
+      color: #faf6f0;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-burgundy::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(194, 162, 120, 0.15), transparent);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .btn-burgundy:hover::before {
+      opacity: 1;
+    }
+
+    .btn-burgundy:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(83, 22, 17, 0.5);
+      border-color: rgba(194, 162, 120, 0.4);
+    }
+
+    .btn-cream {
+      background: #faf6f0;
+      color: #160c07;
+      transition: all 0.3s ease;
+    }
+
+    .btn-cream:hover {
+      background: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(250, 246, 240, 0.3);
+    }
+
+    /* ===== FOOTER ===== */
+    .footer-link {
+      color: rgba(194, 162, 120, 0.7);
+      transition: all 0.3s ease;
+      font-size: 0.9rem;
+    }
+
+    .footer-link:hover {
+      color: #c2a278;
+      padding-right: 6px;
+    }
+
+    /* ===== SOCIAL CIRCLES ===== */
+    .social-circle {
+      width: 40px;
+      height: 40px;
+      border: 1px solid rgba(194, 162, 120, 0.4);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #c2a278;
+      transition: all 0.3s ease;
+      font-size: 0.9rem;
+    }
+
+    .social-circle:hover {
+      background: rgba(194, 162, 120, 0.15);
+      border-color: #c2a278;
+      transform: translateY(-3px);
+    }
+
+    /* ===== LANTERN GLOW ===== */
+    .lantern-glow {
+      filter: drop-shadow(0 0 20px rgba(194, 162, 120, 0.4)) drop-shadow(0 0 40px rgba(194, 162, 120, 0.2));
+    }
+
+    /* ===== RECIPE CARD CTA ===== */
+    .recipe-cta {
+      background: #fdfbf7;
+      transition: background 0.3s ease;
+    }
+
+    .recipe-cta:hover {
+      background: #f2ead8;
+    }
+
+    .recipe-cta i {
+      transition: transform 0.3s ease;
+    }
+
+    .recipe-cta:hover i {
+      transform: translateX(-4px);
+    }
+
+    /* ===== INGREDIENT TABLE ===== */
+    .ingredient-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(194, 162, 120, 0.1);
+      font-size: 0.85rem;
+      color: #4a3020;
+    }
+
+    .ingredient-row::before {
+      content: '◆';
+      color: #c2a278;
+      font-size: 0.5rem;
+      flex-shrink: 0;
+    }
+
+    /* ===== ACTIVE NAV ===== */
+    .nav-link {
+      position: relative;
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      right: 0;
+      left: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #c2a278, transparent);
+      border-radius: 1px;
+    }
+
+    /* ===== ANIMATIONS ON SCROLL ===== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 0.1s;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 0.2s;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 0.3s;
+    }
+
+    .reveal-delay-4 {
+      transition-delay: 0.4s;
+    }
+
+    /* ===== RESPONSIVE IMAGE ===== */
+    .img-cover {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* ===== SCROLLBAR THIN ===== */
+    .thin-scroll::-webkit-scrollbar {
+      height: 3px;
+    }
+
+    .thin-scroll::-webkit-scrollbar-thumb {
+      background: #c2a278;
+      border-radius: 2px;
+    }
+
+    /* ===== VIDEO PROGRESS ===== */
+    .video-progress-bar {
+      height: 3px;
+      background: linear-gradient(90deg, #c2a278 33%, rgba(255, 255, 255, 0.2) 33%);
+      border-radius: 2px;
+    }
+
+    /* ===== WING DECORATION ===== */
+    .wing-deco {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .wing-deco::before,
+    .wing-deco::after {
+      content: '⁕';
+      color: #c2a278;
+      font-size: 1.1rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body class="font-cairo">
+
+  <!-- ============================================================ -->
+  <!--  NAVIGATION BAR                                              -->
+  <!-- ============================================================ -->
+  <header id="navbar" class="nav-glass fixed top-0 right-0 left-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+
+      <!-- LOGO (Right in RTL) -->
+      <a href="#" class="flex items-center gap-3 flex-shrink-0 group">
+        <!-- Marionette SVG Icon -->
+        <div class="relative w-10 h-10">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+            <circle cx="20" cy="8" r="4" stroke="#c2a278" stroke-width="1.5" />
+            <line x1="20" y1="12" x2="20" y2="20" stroke="#c2a278" stroke-width="1.2" />
+            <line x1="20" y1="16" x2="12" y2="22" stroke="#c2a278" stroke-width="1" />
+            <line x1="20" y1="16" x2="28" y2="22" stroke="#c2a278" stroke-width="1" />
+            <line x1="20" y1="20" x2="14" y2="30" stroke="#c2a278" stroke-width="1" />
+            <line x1="20" y1="20" x2="26" y2="30" stroke="#c2a278" stroke-width="1" />
+            <circle cx="12" cy="22" r="2" fill="#c2a278" opacity="0.7" />
+            <circle cx="28" cy="22" r="2" fill="#c2a278" opacity="0.7" />
+            <circle cx="14" cy="30" r="2" fill="#c2a278" opacity="0.6" />
+            <circle cx="26" cy="30" r="2" fill="#c2a278" opacity="0.6" />
+            <line x1="8" y1="2" x2="20" y2="8" stroke="#c2a278" stroke-width="0.8" stroke-dasharray="2" />
+            <line x1="32" y1="2" x2="20" y2="8" stroke="#c2a278" stroke-width="0.8" stroke-dasharray="2" />
+            <line x1="8" y1="2" x2="8" y2="6" stroke="#c2a278" stroke-width="0.8" />
+            <line x1="32" y1="2" x2="32" y2="6" stroke="#c2a278" stroke-width="0.8" />
+          </svg>
+        </div>
+        <div class="flex flex-col leading-tight">
+          <span
+            class="font-reem text-brand-gold text-lg font-bold tracking-wide group-hover:text-brand-gold2 transition-colors">الماريونيت</span>
+          <span class="text-brand-gold3 text-[9px] tracking-widest uppercase font-cairo font-light">AL MARIONETTE</span>
+        </div>
+      </a>
+
+      <!-- DESKTOP NAV LINKS (Center) -->
+      <nav class="hidden lg:flex items-center gap-7 flex-1 justify-center" role="navigation"
+        aria-label="القائمة الرئيسية">
+        <a href="#home"
+          class="nav-link active  text-brand-gold font-cairo text-sm font-medium transition-colors hover:text-brand-gold2">الرئيسية</a>
+        <a href="#about"
+          class="nav-link text-white/80 font-cairo text-sm font-medium transition-colors hover:text-brand-gold">من
+          نحن</a>
+        <a href="menu.html"
+          class="nav-link text-white/80 font-cairo text-sm font-medium transition-colors hover:text-brand-gold">قائمة
+          الأطباق</a>
+        <a href="#orders"
+          class="nav-link text-white/80 font-cairo text-sm font-medium transition-colors hover:text-brand-gold">الطلبات</a>
+        <a href="#contact"
+          class="nav-link text-white/80 font-cairo text-sm font-medium transition-colors hover:text-brand-gold">اتصل
+          بنا</a>
+      </nav>
+
+      <!-- CTA (Left in RTL) -->
+      <div class="flex items-center gap-3 flex-shrink-0">
+        <a href="#orders" id="book-now-btn"
+          class="btn-cream hidden sm:inline-flex items-center gap-2 px-5 py-2 text-sm font-bold font-cairo rounded-none border border-brand-gold/30 shadow-sm">
+          <i class="fa-regular fa-calendar-check text-xs"></i>
+          احجز الآن
+        </a>
+        <!-- Mobile menu -->
+        <button id="mobile-menu-btn" class="lg:hidden text-brand-gold text-xl p-2" aria-label="فتح القائمة">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="lg:hidden hidden border-t border-brand-gold/10 bg-brand-darker/95">
+      <nav class="flex flex-col p-4 gap-2">
+        <a href="#home"
+          class="text-brand-gold font-cairo text-sm py-2 px-4 rounded hover:bg-brand-gold/10 transition-colors">الرئيسية</a>
+        <a href="#about"
+          class="text-white/80 font-cairo text-sm py-2 px-4 rounded hover:bg-brand-gold/10 hover:text-brand-gold transition-colors">من
+          نحن</a>
+        <a href="menu.html"
+          class="text-white/80 font-cairo text-sm py-2 px-4 rounded hover:bg-brand-gold/10 hover:text-brand-gold transition-colors">قائمة
+          الأطباق</a>
+        <a href="#orders"
+          class="text-white/80 font-cairo text-sm py-2 px-4 rounded hover:bg-brand-gold/10 hover:text-brand-gold transition-colors">الطلبات</a>
+        <a href="#contact"
+          class="text-white/80 font-cairo text-sm py-2 px-4 rounded hover:bg-brand-gold/10 hover:text-brand-gold transition-colors">اتصل
+          بنا</a>
+        <a href="#orders" class="btn-cream mt-2 text-center py-2 px-4 font-bold text-sm font-cairo">احجز الآن</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- ============================================================ -->
+  <!--  HERO SECTION                                                -->
+  <!-- ============================================================ -->
+  <section id="home" class="hero-bg relative min-h-screen flex items-center overflow-hidden">
+
+    <!-- Geometric Pattern Overlay -->
+    <div class="geo-overlay"></div>
+
+    <!-- Top and bottom border ornament bands -->
+    <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-brand-gold/40 to-transparent">
+    </div>
+    <div
+      class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-brand-gold/40 to-transparent">
+    </div>
+
+    <!-- Corner Islamic geometric SVG ornaments -->
+    <svg class="absolute top-16 right-0 w-48 h-48 opacity-10" viewBox="0 0 200 200" fill="none">
+      <path d="M200,0 L200,80 L160,80 L160,40 L120,40 L120,0 Z" fill="#c2a278" />
+      <path d="M200,0 L200,50 L180,50 L180,20 L150,20 L150,0 Z" fill="#c2a278" opacity="0.6" />
+      <circle cx="190" cy="10" r="6" fill="#c2a278" opacity="0.5" />
+      <circle cx="170" cy="30" r="4" fill="#c2a278" opacity="0.3" />
+    </svg>
+    <svg class="absolute bottom-0 left-0 w-48 h-48 opacity-10" viewBox="0 0 200 200" fill="none">
+      <path d="M0,200 L0,120 L40,120 L40,160 L80,160 L80,200 Z" fill="#c2a278" />
+      <path d="M0,200 L0,150 L20,150 L20,180 L50,180 L50,200 Z" fill="#c2a278" opacity="0.6" />
+      <circle cx="10" cy="190" r="6" fill="#c2a278" opacity="0.5" />
+      <circle cx="30" cy="170" r="4" fill="#c2a278" opacity="0.3" />
+    </svg>
+    <svg class="absolute top-16 left-0 w-48 h-48 opacity-10" viewBox="0 0 200 200" fill="none">
+      <path d="M0,0 L0,80 L40,80 L40,40 L80,40 L80,0 Z" fill="#c2a278" />
+      <circle cx="10" cy="10" r="6" fill="#c2a278" opacity="0.5" />
+    </svg>
+
+    <!-- Radial vignette -->
+    <div class="hero-vignette absolute inset-0 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-6 pt-20 pb-12 w-full relative z-10">
+      <div class="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
+
+        <!-- ====== RIGHT: CAROUSEL ====== -->
+        <div class="w-full lg:w-[52%] relative flex-shrink-0 order-1 lg:order-2 reveal">
+
+          <!-- Carousel Container -->
+          <div class="relative rounded-2xl overflow-hidden shadow-gold-lg" style="aspect-ratio:4/3;">
+
+            <!-- Slides -->
+            <div id="carousel-track" class="flex w-full h-full carousel-track">
+
+              <!-- Slide 1: Beef with fruits oven  -->
+              <div class="min-w-full h-full relative">
+                <img src="fruitymeat.png" alt="لحم بالفرن معطر بالفواكه " class="img-cover" loading="eager" />
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/60 via-transparent to-transparent"></div>
+                <div class="absolute bottom-4 right-4 left-4">
+                  <span class="font-cairo text-white/90 text-sm font-light tracking-wide">لحم بالفرن معطر
+                    بالفواكه</span>
+                </div>
+              </div>
+
+              <!-- Slide 2: Pomegranate Lamb -->
+              <div class="min-w-full h-full relative">
+                <img src="doopflowers.png" alt="موزة لحم بصوص الرمان" class="img-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/60 via-transparent to-transparent"></div>
+                <div class="absolute bottom-4 right-4 left-4">
+                  <span class="font-cairo text-white/90 text-sm font-light tracking-wide">موزة لحم بصوص الرمان</span>
+                </div>
+              </div>
+
+              <!-- Slide 3: Arabic Platter -->
+              <div class="min-w-full h-full relative">
+                <img src="honeyandnutsmeat.png" alt="طاجن لحم بالعسل والمكسرات " class="img-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/60 via-transparent to-transparent"></div>
+                <div class="absolute bottom-4 right-4 left-4">
+                  <span class="font-cairo text-white/90 text-sm font-light tracking-wide">طاجن لحم بالعسل و
+                    المكسرات</span>
+                </div>
+              </div>
+
+              <!-- Slide 4: Kofta Grilled -->
+              <div class="min-w-full h-full relative">
+                <img src="grapegrilledmeat.png" alt=" مشاوي على الفحم بدبس العنب" class="img-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/60 via-transparent to-transparent"></div>
+                <div class="absolute bottom-4 right-4 left-4">
+                  <span class="font-cairo text-white/90 text-sm font-light tracking-wide">مشاوي على الفحم بدبس
+                    العنب</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Gold frame border -->
+            <div class="absolute inset-0 rounded-2xl border border-brand-gold/20 pointer-events-none"></div>
+            <!-- Inner frame -->
+            <div class="absolute inset-2 rounded-xl border border-brand-gold/8 pointer-events-none"></div>
+
+            <!-- Prev Arrow -->
+            <button id="prev-btn"
+              class="absolute top-1/2 right-3 -translate-y-1/2 w-10 h-10 bg-brand-dark/60 hover:bg-brand-dark/90 border border-brand-gold/30 rounded-full flex items-center justify-center text-brand-gold transition-all duration-300 hover:scale-110 z-10"
+              aria-label="السابق">
+              <i class="fa-solid fa-chevron-right text-xs"></i>
+            </button>
+
+            <!-- Next Arrow -->
+            <button id="next-btn"
+              class="absolute top-1/2 left-3 -translate-y-1/2 w-10 h-10 bg-brand-dark/60 hover:bg-brand-dark/90 border border-brand-gold/30 rounded-full flex items-center justify-center text-brand-gold transition-all duration-300 hover:scale-110 z-10"
+              aria-label="التالي">
+              <i class="fa-solid fa-chevron-left text-xs"></i>
+            </button>
+          </div>
+
+          <!-- Dots -->
+          <div id="carousel-dots" class="flex justify-center gap-2 mt-4" role="tablist" aria-label="شرائح العرض">
+            <button class="carousel-dot active" data-index="0" role="tab" aria-selected="true"
+              aria-label="الشريحة 1"></button>
+            <button class="carousel-dot" data-index="1" role="tab" aria-selected="false"
+              aria-label="الشريحة 2"></button>
+            <button class="carousel-dot" data-index="2" role="tab" aria-selected="false"
+              aria-label="الشريحة 3"></button>
+            <button class="carousel-dot" data-index="3" role="tab" aria-selected="false"
+              aria-label="الشريحة 4"></button>
+          </div>
+        </div>
+
+        <!-- ====== LEFT: COPY ====== -->
+        <div class="w-full lg:w-[48%] text-right lg:text-right order-2 lg:order-1">
+
+          <!-- Eyebrow -->
+          <div class="flex items-center gap-3 mb-4 justify-end reveal reveal-delay-1">
+            <span class="h-px w-12 bg-gradient-to-l from-brand-gold to-transparent"></span>
+            <span class="text-brand-gold font-cairo text-xs tracking-widest uppercase font-medium">مطعم مصري تراثي
+              فاخر</span>
+          </div>
+
+          <!-- Main Title -->
+          <h1 class="font-reem text-brand-gold leading-tight mb-5 reveal reveal-delay-1"
+            style="font-size:clamp(2rem,5vw,3.5rem);">
+            الماريونيت..
+            <br />
+            <span class="text-white">تراث يتجدد</span>
+            <br />
+            <span class="text-brand-gold2">بروح مصرية</span>
+          </h1>
+
+          <!-- Gold separator -->
+          <div class="flex items-center justify-end gap-3 mb-5 reveal reveal-delay-2">
+            <div class="h-px flex-1 max-w-20 bg-gradient-to-l from-brand-gold/60 to-transparent"></div>
+            <span class="text-brand-gold text-lg">⁕</span>
+            <div class="h-px w-6 bg-brand-gold/30"></div>
+          </div>
+
+          <!-- Description -->
+          <p class="text-white/70 font-cairo leading-relaxed mb-8 text-base reveal reveal-delay-2"
+            style="max-width:480px; margin-right:auto; margin-left:0;">
+            نقدم لكم أطباقاً تراثية من مطابخ العالم بلمسة مصرية أصيلة، بنكهات غنية تحكي قصصاً من الماضي بروح الحاضر.
+          </p>
+
+          <!-- CTA -->
+          <div class="flex items-center gap-4 justify-end flex-wrap reveal reveal-delay-3">
+            <a href="#menu" id="explore-menu-btn"
+              class="btn-burgundy inline-flex items-center gap-3 px-7 py-3 rounded-full font-cairo font-bold text-base shadow-xl">
+              استكشف قائمتنا
+              <i class="fa-solid fa-arrow-left text-sm"></i>
+            </a>
+            <a href="#video"
+              class="flex items-center gap-2 text-white/70 hover:text-brand-gold transition-colors group">
+              <span
+                class="w-10 h-10 rounded-full border border-white/30 group-hover:border-brand-gold/50 flex items-center justify-center transition-all">
+                <i class="fa-solid fa-play text-xs mr-[-2px]"></i>
+              </span>
+              <span class="font-cairo text-sm">شاهد الفيديو</span>
+            </a>
+          </div>
+
+          <!-- Stats row -->
+          <div class="flex items-center gap-8 mt-10 justify-end reveal reveal-delay-4">
+            <div class="text-right">
+              <div class="font-reem text-brand-gold text-2xl font-bold">+10</div>
+              <div class="text-white/50 text-xs font-cairo">طبق تراثي</div>
+            </div>
+            <div class="h-8 w-px bg-brand-gold/20"></div>
+            <div class="text-right">
+              <div class="font-reem text-brand-gold text-2xl font-bold">+10</div>
+              <div class="text-white/50 text-xs font-cairo">سنوات خبرة</div>
+            </div>
+            <div class="h-8 w-px bg-brand-gold/20"></div>
+            <div class="text-right">
+              <div class="font-reem text-brand-gold text-2xl font-bold">99%</div>
+              <div class="text-white/50 text-xs font-cairo">رضا العملاء</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 opacity-50 animate-bounce">
+      <span class="text-brand-gold/60 font-cairo text-[10px] tracking-widest">اكتشف المزيد</span>
+      <i class="fa-solid fa-chevron-down text-brand-gold/60 text-xs"></i>
+    </div>
+  </section>
+
+
+  <!-- ============================================================ -->
+  <!--  FEATURED DISHES SECTION                                     -->
+  <!-- ============================================================ -->
+  <section id="menu" class="bg-brand-cream py-20 relative overflow-hidden">
+
+    <!-- Subtle top border -->
+    <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-gold/30 to-transparent">
+    </div>
+
+    <!-- Background watermark -->
+    <div class="absolute inset-0 opacity-[0.025] pointer-events-none select-none flex items-center justify-center">
+      <span class="font-reem text-brand-dark"
+        style="font-size:18rem; letter-spacing:-0.05em; transform:rotate(-10deg);">الماريونيت</span>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+
+      <!-- Section Header -->
+      <div class="text-center mb-14 reveal">
+        <h2 class="font-reem text-brand-dark font-bold mb-3" style="font-size:clamp(1.8rem,4vw,2.8rem);">
+          أطباقنا المميزة
+        </h2>
+        <div class="wing-deco font-cairo text-brand-gold3 text-sm mb-4">
+          تجربة تراثية بطابع مصري
+        </div>
+        <div class="flex items-center justify-center gap-4">
+          <div class="h-px w-20 bg-gradient-to-l from-brand-gold to-transparent"></div>
+          <div class="w-2 h-2 rotate-45 bg-brand-gold/50"></div>
+          <div class="h-px w-20 bg-gradient-to-r from-brand-gold to-transparent"></div>
+        </div>
+      </div>
+
+      <!-- 4-column Dish Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+
+        <!-- Card 1: Oven Roasted Meat -->
+        <article id="dish-card-1" class="dish-card rounded-2xl overflow-hidden group reveal reveal-delay-1">
+          <div class="relative h-52 overflow-hidden">
+            <img src="fruitymeat.png" alt="لحم بالفرن معطر بالفواكه" class="img-cover dish-img" loading="lazy" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-brand-dark/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+            </div>
+            <!-- Category badge -->
+            <div
+              class="absolute top-3 right-3 bg-brand-burgundy/90 text-white text-[10px] font-cairo px-2 py-1 rounded-full">
+              فرن
+            </div>
+          </div>
+          <div class="p-4">
+            <h3 class="font-cairo font-bold text-brand-dark text-base mb-2 leading-snug">
+              لحم بالفرن معطر بالفواكه
+            </h3>
+            <p class="text-brand-dark/60 font-cairo text-xs leading-relaxed mb-4">
+              لحم متبل بعطور مصرية وفواكه، يُشوى ببطء في الفرن حتى النضج.
+            </p>
+            <div class="flex items-center justify-between">
+              <a href="menu.html#mains"
+                class="inline-flex items-center gap-1 text-brand-gold3 hover:text-brand-burgundy font-cairo text-xs font-bold transition-colors group/link">
+                <span>عرض التفاصيل</span>
+                <i class="fa-solid fa-arrow-left text-[10px] group-hover/link:-translate-x-1 transition-transform"></i>
+              </a>
+              <button
+                class="w-7 h-7 rounded-full border border-brand-gold/30 flex items-center justify-center text-brand-gold hover:bg-brand-burgundy hover:border-brand-burgundy hover:text-white transition-all text-xs"
+                aria-label="إضافة إلى الطلب">
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Lamb Shank Pomegranate -->
+        <article id="dish-card-2" class="dish-card rounded-2xl overflow-hidden group reveal reveal-delay-2">
+          <div class="relative h-52 overflow-hidden">
+            <img src="doopflowers.png" alt="موزة بصوص الرمان" class="img-cover dish-img" loading="lazy" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-brand-dark/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+            </div>
+            <div
+              class="absolute top-3 right-3 bg-brand-burgundy/90 text-white text-[10px] font-cairo px-2 py-1 rounded-full">
+              خاص
+            </div>
+          </div>
+          <div class="p-4">
+            <h3 class="font-cairo font-bold text-brand-dark text-base mb-2 leading-snug">
+              موزة بصوص الرمان
+            </h3>
+            <p class="text-brand-dark/60 font-cairo text-xs leading-relaxed mb-4">
+              موزة لحم غنية بنكهة الرمان والمشمش تقدم مع لمسة من الجمال الكلاسيكي.
+            </p>
+            <div class="flex items-center justify-between">
+              <a href="menu.html#mains"
+                class="inline-flex items-center gap-1 text-brand-gold3 hover:text-brand-burgundy font-cairo text-xs font-bold transition-colors group/link">
+                <span>عرض التفاصيل</span>
+                <i class="fa-solid fa-arrow-left text-[10px] group-hover/link:-translate-x-1 transition-transform"></i>
+              </a>
+              <button
+                class="w-7 h-7 rounded-full border border-brand-gold/30 flex items-center justify-center text-brand-gold hover:bg-brand-burgundy hover:border-brand-burgundy hover:text-white transition-all text-xs"
+                aria-label="إضافة إلى الطلب">
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Tajine Honey Almond -->
+        <article id="dish-card-3" class="dish-card rounded-2xl overflow-hidden group reveal reveal-delay-3">
+          <div class="relative h-52 overflow-hidden">
+            <img src="honeyandnutsmeat.png" alt="طاجن لحم بالعسل واللوز" class="img-cover dish-img" loading="lazy" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-brand-dark/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+            </div>
+            <div
+              class="absolute top-3 right-3 bg-brand-gold/90 text-brand-dark text-[10px] font-cairo font-bold px-2 py-1 rounded-full">
+              الأكثر طلباً
+            </div>
+          </div>
+          <div class="p-4">
+            <h3 class="font-cairo font-bold text-brand-dark text-base mb-2 leading-snug">
+              طاجن لحم بالعسل واللوز
+            </h3>
+            <p class="text-brand-dark/60 font-cairo text-xs leading-relaxed mb-4">
+              لحم طري مطهو بالعسل واللوز والتوابل الشرقية، يقدم مع الأرز الأبيض.
+            </p>
+            <div class="flex items-center justify-between">
+              <a href="menu.html#mains"
+                class="inline-flex items-center gap-1 text-brand-gold3 hover:text-brand-burgundy font-cairo text-xs font-bold transition-colors group/link">
+                <span>عرض التفاصيل</span>
+                <i class="fa-solid fa-arrow-left text-[10px] group-hover/link:-translate-x-1 transition-transform"></i>
+              </a>
+              <button
+                class="w-7 h-7 rounded-full border border-brand-gold/30 flex items-center justify-center text-brand-gold hover:bg-brand-burgundy hover:border-brand-burgundy hover:text-white transition-all text-xs"
+                aria-label="إضافة إلى الطلب">
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Grilled Grape Molasses -->
+        <article id="dish-card-4" class="dish-card rounded-2xl overflow-hidden group reveal reveal-delay-4">
+          <div class="relative h-52 overflow-hidden">
+            <img src="grapegrilledmeat.png" alt="مشاوي بدبس العنب" class="img-cover dish-img" loading="lazy" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-brand-dark/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+            </div>
+            <div
+              class="absolute top-3 right-3 bg-brand-burgundy/90 text-white text-[10px] font-cairo px-2 py-1 rounded-full">
+              مشاوي
+            </div>
+          </div>
+          <div class="p-4">
+            <h3 class="font-cairo font-bold text-brand-dark text-base mb-2 leading-snug">
+              مشاوي بدبس العنب
+            </h3>
+            <p class="text-brand-dark/60 font-cairo text-xs leading-relaxed mb-4">
+              شرائح لحم متبلة بدبس العنب والتوابل المصرية، مشوية على الفحم.
+            </p>
+            <div class="flex items-center justify-between">
+              <a href="menu.html#mains"
+                class="inline-flex items-center gap-1 text-brand-gold3 hover:text-brand-burgundy font-cairo text-xs font-bold transition-colors group/link">
+                <span>عرض التفاصيل</span>
+                <i class="fa-solid fa-arrow-left text-[10px] group-hover/link:-translate-x-1 transition-transform"></i>
+              </a>
+              <button
+                class="w-7 h-7 rounded-full border border-brand-gold/30 flex items-center justify-center text-brand-gold hover:bg-brand-burgundy hover:border-brand-burgundy hover:text-white transition-all text-xs"
+                aria-label="إضافة إلى الطلب">
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Bottom CTA -->
+      <div class="text-center reveal">
+        <a href="menu.html" id="view-all-dishes-btn"
+          class="btn-burgundy inline-flex items-center gap-3 px-12 py-4 rounded-full font-cairo font-bold text-base shadow-xl">
+          <i class="fa-solid fa-utensils text-sm"></i>
+          عرض جميع الأطباق
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom border -->
+    <div
+      class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-gold/30 to-transparent">
+    </div>
+  </section>
+
+
+  <!-- ============================================================ -->
+  <!--  FEATURES & PHILOSOPHY (DARK SECTION)                       -->
+  <!-- ============================================================ -->
+  <section id="about" class="bg-brand-dark relative overflow-hidden py-20">
+
+    <!-- Geo overlay -->
+    <div class="geo-overlay"></div>
+    <div class="absolute inset-0 opacity-5 pointer-events-none"
+      style="background-image: radial-gradient(circle at 25% 50%, #c2a278 1px, transparent 1px), radial-gradient(circle at 75% 50%, #c2a278 1px, transparent 1px); background-size: 40px 40px;">
+    </div>
+
+    <!-- Top + Bottom border -->
+    <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-gold/30 to-transparent">
+    </div>
+    <div
+      class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-gold/30 to-transparent">
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+
+      <!-- Section Header -->
+      <div class="text-center mb-14 reveal">
+        <p class="text-brand-gold/60 font-cairo text-xs tracking-widest uppercase mb-3">لماذا تختارنا؟</p>
+        <h2 class="font-reem text-white font-bold" style="font-size:clamp(1.6rem,3.5vw,2.4rem);">
+          فلسفتنا في <span class="text-gold-gradient">المطبخ المصري</span>
+        </h2>
+      </div>
+
+      <!-- 4 Features Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- Feature 1: Atmosphere -->
+        <div id="feature-1" class="feature-col text-center group reveal reveal-delay-1">
+          <div class="feature-icon-wrap mx-auto mb-5">
+            <!-- Lantern Icon -->
+            <svg class="w-8 h-8 text-brand-gold" viewBox="0 0 32 32" fill="none" stroke="currentColor"
+              stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 4h8l2 4H10L12 4z" />
+              <path d="M10 8v14a2 2 0 002 2h8a2 2 0 002-2V8z" />
+              <path d="M14 12v8M18 12v8M16 8v-1" />
+              <path d="M13 28h6M16 28v2" />
+              <path d="M10 13H8M24 13h-2M10 17H8M24 17h-2" />
+            </svg>
+          </div>
+          <h3 class="font-cairo font-bold text-white text-base mb-3 group-hover:text-brand-gold transition-colors">
+            أجواء مصرية أصيلة
+          </h3>
+          <div class="h-px w-8 bg-brand-gold/30 mx-auto mb-3"></div>
+          <p class="font-cairo text-white/50 text-sm leading-relaxed group-hover:text-white/70 transition-colors">
+            استمتع بأجواء تراثية تعكس دفء الضيافة المصرية الأصيلة
+          </p>
+        </div>
+
+        <!-- Feature 2: Passion -->
+        <div id="feature-2" class="feature-col text-center group reveal reveal-delay-2">
+          <div class="feature-icon-wrap mx-auto mb-5">
+            <svg class="w-8 h-8 text-brand-gold" viewBox="0 0 32 32" fill="none" stroke="currentColor"
+              stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 28s-12-7-12-15a7 7 0 0114 0 7 7 0 0114 0c0 8-12 15-12 15z" />
+              <path d="M16 10c0-2 1.5-4 4-4" />
+            </svg>
+          </div>
+          <h3 class="font-cairo font-bold text-white text-base mb-3 group-hover:text-brand-gold transition-colors">
+            شغف وحب
+          </h3>
+          <div class="h-px w-8 bg-brand-gold/30 mx-auto mb-3"></div>
+          <p class="font-cairo text-white/50 text-sm leading-relaxed group-hover:text-white/70 transition-colors">
+            كل طبق يُعد بحب وشغف حقيقي لإرضاء ضيوفنا الكرام
+          </p>
+        </div>
+
+        <!-- Feature 3: Spices -->
+        <div id="feature-3" class="feature-col text-center group reveal reveal-delay-3">
+          <div class="feature-icon-wrap mx-auto mb-5">
+            <svg class="w-8 h-8 text-brand-gold" viewBox="0 0 32 32" fill="none" stroke="currentColor"
+              stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="16" cy="24" rx="8" ry="4" />
+              <path d="M8 24V10a8 8 0 0016 0v14" />
+              <path d="M12 10c0-2 1.8-4 4-4s4 2 4 4" />
+              <circle cx="16" cy="6" r="2" />
+              <path d="M13 16h6M13 19h6M13 22h6" />
+            </svg>
+          </div>
+          <h3 class="font-cairo font-bold text-white text-base mb-3 group-hover:text-brand-gold transition-colors">
+            توليفة توابل خاصة
+          </h3>
+          <div class="h-px w-8 bg-brand-gold/30 mx-auto mb-3"></div>
+          <p class="font-cairo text-white/50 text-sm leading-relaxed group-hover:text-white/70 transition-colors">
+            خلطة توابل سرية تمنح أطباقنا طابعها الفريد الذي لا يُنسى
+          </p>
+        </div>
+
+        <!-- Feature 4: Quality -->
+        <div id="feature-4" class="feature-col text-center group reveal reveal-delay-4">
+          <div class="feature-icon-wrap mx-auto mb-5">
+            <svg class="w-8 h-8 text-brand-gold" viewBox="0 0 32 32" fill="none" stroke="currentColor"
+              stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 12h20v12a2 2 0 01-2 2H8a2 2 0 01-2-2V12z" />
+              <path d="M4 8h24v4H4zM12 8V6a4 4 0 018 0v2" />
+              <path d="M16 16v4M13 18h6" />
+            </svg>
+          </div>
+          <h3 class="font-cairo font-bold text-white text-base mb-3 group-hover:text-brand-gold transition-colors">
+            مكونات عالية الجودة
+          </h3>
+          <div class="h-px w-8 bg-brand-gold/30 mx-auto mb-3"></div>
+          <p class="font-cairo text-white/50 text-sm leading-relaxed group-hover:text-white/70 transition-colors">
+            نستخدم أفضل المكونات الطبيعية الطازجة في كل وصفاتنا
+          </p>
+        </div>
+      </div>
+
+      <!-- Bottom decorative divider -->
+      <div class="flex items-center justify-center gap-4 mt-14 reveal">
+        <div class="h-px flex-1 bg-gradient-to-r from-transparent to-brand-gold/30"></div>
+        <div class="flex gap-2">
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-gold/40"></span>
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-gold/70"></span>
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-gold/40"></span>
+        </div>
+        <div class="h-px flex-1 bg-gradient-to-l from-transparent to-brand-gold/30"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================ -->
+  <!--  RECIPE VIDEO & INGREDIENTS SECTION                         -->
+  <!-- ============================================================ -->
+  <section id="video" class="bg-brand-cream2 relative overflow-hidden py-20">
+
+    <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-gold/30 to-transparent">
+    </div>
+
+    <!-- Decorative copper pot SVG (bottom left) -->
+    <div class="absolute bottom-0 left-0 w-48 h-48 opacity-10 pointer-events-none">
+      <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+        <ellipse cx="100" cy="150" rx="60" ry="20" fill="#a07850" />
+        <path d="M50 80 Q40 100 40 130 Q40 160 100 160 Q160 160 160 130 Q160 100 150 80 Z" fill="#c2a278" />
+        <ellipse cx="100" cy="80" rx="50" ry="15" fill="#d4b896" />
+        <path d="M60 80 Q60 50 100 45 Q140 50 140 80" stroke="#a07850" stroke-width="3" fill="none" />
+        <path d="M30 90 Q20 95 22 105 Q25 115 40 115" stroke="#a07850" stroke-width="4" fill="none"
+          stroke-linecap="round" />
+        <path d="M170 90 Q180 95 178 105 Q175 115 160 115" stroke="#a07850" stroke-width="4" fill="none"
+          stroke-linecap="round" />
+        <path d="M70 50 Q65 30 70 20 M100 48 Q100 25 105 15 M130 50 Q135 30 130 20" stroke="#a07850" stroke-width="2"
+          stroke-linecap="round" opacity="0.6" />
+      </svg>
+    </div>
+
+    <!-- Right corner coffee pot -->
+    <div class="absolute top-10 right-0 w-32 h-40 opacity-8 pointer-events-none">
+      <svg viewBox="0 0 120 160" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full opacity-10">
+        <path d="M50 30 Q45 20 50 10 Q55 0 60 5 Q65 10 60 20 Q58 28 55 30Z" fill="#c2a278" />
+        <path d="M30 50 Q25 40 30 35 L90 35 Q95 40 90 50 L80 130 Q75 145 60 145 Q45 145 40 130Z" fill="#c2a278" />
+        <ellipse cx="60" cy="35" rx="30" ry="8" fill="#d4b896" />
+        <path d="M90 60 Q110 65 108 80 Q106 95 90 90" stroke="#a07850" stroke-width="3" fill="none" />
+        <rect x="45" y="145" width="30" height="8" rx="4" fill="#a07850" />
+      </svg>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <div class="flex flex-col lg:flex-row items-start gap-12 lg:gap-16">
+
+        <!-- ====== RIGHT: VIDEO + INGREDIENTS ====== -->
+        <div class="w-full lg:w-[55%] order-2 lg:order-1 reveal">
+
+          <!-- Video Container -->
+          <div class="relative rounded-2xl overflow-hidden shadow-card mb-6 cursor-pointer group"
+            style="aspect-ratio:16/9;" id="video-container">
+            <!-- Real Video Element -->
+            <video id="main-video" class="absolute inset-0 w-full h-full object-cover hidden" src="honeyandnutsmeat.mp4" preload="metadata"></video>
+            
+            <!-- Poster & Overlay -->
+            <div id="video-placeholder" class="absolute inset-0 transition-opacity duration-300">
+              <img src="honeyandnutsmeat.png"
+                alt="طاجن اللحم بالعسل والمكسرات"
+                class="img-cover transition-transform duration-700 group-hover:scale-105" />
+              <!-- Dark overlay -->
+              <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/70 via-brand-dark/20 to-transparent"></div>
+
+              <!-- Play Button -->
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="play-btn relative" role="button" aria-label="تشغيل الفيديو" id="play-btn">
+                  <i class="fa-solid fa-play text-brand-burgundy text-xl mr-[-2px]"></i>
+                </div>
+              </div>
+
+              <!-- Video duration bar -->
+              <div class="absolute bottom-0 left-0 right-0 p-3">
+                <div class="flex items-center gap-3 text-white/70 text-xs font-cairo mb-2">
+                  <span>0:00</span>
+                  <div class="flex-1 video-progress-bar"></div>
+                  <span>0:19</span>
+                  <i class="fa-solid fa-volume-high text-xs"></i>
+                  <i class="fa-solid fa-expand text-xs"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ingredients & Method Card -->
+          <div class="bg-white rounded-2xl shadow-card border border-brand-gold/10 overflow-hidden">
+            <div class="grid grid-cols-2 divide-x divide-x-reverse divide-brand-gold/10">
+
+              <!-- Ingredients -->
+              <div class="p-5">
+                <h4 class="font-reem font-bold text-brand-dark text-sm mb-4 flex items-center gap-2">
+                  <span class="w-4 h-4 rounded-full bg-brand-gold/20 flex items-center justify-center">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-gold"></span>
+                  </span>
+                  المقادير
+                </h4>
+                <div class="space-y-0.5">
+                  <div class="ingredient-row">1 كيلو لحم مقطع مكعبات</div>
+                  <div class="ingredient-row">زنجبيل طازج وثوم وقرفة</div>
+                  <div class="ingredient-row">عسل نحل وخل بلسمي</div>
+                  <div class="ingredient-row">لوز مقشر وكريمة طهي</div>
+                  <div class="ingredient-row">مكعبات جزر وبطاطس</div>
+                </div>
+                <p class="text-[11px] text-brand-gold3 mt-3">و٧ مكونات أخرى في الوصفة الكاملة</p>
+              </div>
+
+              <!-- Method -->
+              <div class="p-5">
+                <h4 class="font-reem font-bold text-brand-dark text-sm mb-4 flex items-center gap-2">
+                  <span class="w-4 h-4 rounded-full bg-brand-burgundy/20 flex items-center justify-center">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-burgundy"></span>
+                  </span>
+                  طريقة التحضير
+                </h4>
+                <div class="space-y-2 text-xs font-cairo text-brand-dark/60">
+                  <div class="flex gap-2">
+                    <span class="text-brand-gold font-bold flex-shrink-0">١.</span>
+                    <span>تتبيل اللحم وتركه في الثلاجة</span>
+                  </div>
+                  <div class="flex gap-2">
+                    <span class="text-brand-gold font-bold flex-shrink-0">٢.</span>
+                    <span>تحضير صلصة العسل واللوز</span>
+                  </div>
+                  <div class="flex gap-2">
+                    <span class="text-brand-gold font-bold flex-shrink-0">٣.</span>
+                    <span>الطهي في الفرن حتى ينضج اللحم</span>
+                  </div>
+                </div>
+                <p class="text-[11px] text-brand-gold3 mt-3">و٢ خطوة أخرى حتى التقديم</p>
+              </div>
+            </div>
+
+            <!-- Card footer: sends the reader to the full recipe -->
+            <a href="dish-honey-tagine.html"
+              class="recipe-cta flex items-center justify-between gap-3 px-5 py-4 border-t border-brand-gold/15">
+              <span class="flex items-center gap-2 text-brand-burgundy font-cairo font-bold text-sm">
+                اقرأ الوصفة كاملة وشاهد الفيديو
+                <i class="fa-solid fa-arrow-left text-xs"></i>
+              </span>
+              <span class="text-brand-dark/40 font-cairo text-[11px]">طاجن لحم بالعسل واللوز</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ====== LEFT: COPY ====== -->
+        <div class="w-full lg:w-[45%] order-1 lg:order-2 text-right reveal reveal-delay-1">
+
+          <!-- Eyebrow -->
+          <div class="flex items-center gap-3 mb-4 justify-end">
+            <span class="h-px w-12 bg-gradient-to-l from-brand-gold/60 to-transparent"></span>
+            <span class="text-brand-gold3 font-cairo text-xs tracking-widest uppercase">وصفاتنا السرية</span>
+          </div>
+
+          <h2 class="font-reem text-brand-dark font-bold leading-tight mb-5"
+            style="font-size:clamp(1.6rem,3.5vw,2.5rem);">
+            وصفاتنا..
+            <span class="text-brand-burgundy">شاهد طريقة</span>
+            <br />تحضير أطباقنا الشهية
+          </h2>
+
+          <div class="flex items-center justify-end gap-3 mb-5">
+            <div class="h-px flex-1 max-w-16 bg-gradient-to-l from-brand-gold/40 to-transparent"></div>
+            <span class="text-brand-gold opacity-60">⁕</span>
+          </div>
+
+          <p class="text-brand-dark/60 font-cairo leading-relaxed mb-8 text-sm">
+            اكتشف أسرار التحضير خطوة بخطوة وشاهد كيف ندمج النكهات التراثية المصرية في كل طبق، من اختيار المكونات الطازجة
+            إلى لحظة التقديم المثالية.
+          </p>
+
+          <!-- Feature points -->
+          <div class="space-y-4 mb-8">
+            <div class="flex items-center gap-3 justify-end">
+              <span class="font-cairo text-brand-dark/70 text-sm">وصفات مجربة ومضمونة النتيجة</span>
+              <div class="w-7 h-7 rounded-full bg-brand-burgundy/10 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-check text-brand-burgundy text-[10px]"></i>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 justify-end">
+              <span class="font-cairo text-brand-dark/70 text-sm">شرح مفصل خطوة بخطوة</span>
+              <div class="w-7 h-7 rounded-full bg-brand-burgundy/10 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-check text-brand-burgundy text-[10px]"></i>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 justify-end">
+              <span class="font-cairo text-brand-dark/70 text-sm">أسرار الطهاة المحترفين</span>
+              <div class="w-7 h-7 rounded-full bg-brand-burgundy/10 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-check text-brand-burgundy text-[10px]"></i>
+              </div>
+            </div>
+          </div>
+
+          <a href="#video" id="watch-now-btn"
+            class="btn-burgundy inline-flex items-center gap-3 px-8 py-3.5 rounded-full font-cairo font-bold text-base shadow-xl">
+            <i class="fa-solid fa-circle-play text-base"></i>
+            شاهد الآن
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <div
+      class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-gold/30 to-transparent">
+    </div>
+  </section>
+
+
+  <!-- ============================================================ -->
+  <!--  FOOTER                                                      -->
+  <!-- ============================================================ -->
+  <footer id="contact" class="bg-brand-darker relative overflow-hidden">
+
+    <!-- Geometric overlay -->
+    <div class="geo-overlay"></div>
+    <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-gold/30 to-transparent">
+    </div>
+
+    <!-- Ambient Lantern (far left) -->
+    <div class="absolute left-4 bottom-16 w-28 h-44 opacity-15 pointer-events-none lantern-glow hidden lg:block">
+      <svg viewBox="0 0 100 160" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+        <!-- Chain -->
+        <line x1="50" y1="0" x2="50" y2="15" stroke="#c2a278" stroke-width="1.5" />
+        <!-- Top cap -->
+        <path d="M35 15 L65 15 L70 25 L30 25 Z" fill="#c2a278" />
+        <!-- Top octagon -->
+        <polygon points="40,25 60,25 70,35 70,55 60,65 40,65 30,55 30,35" fill="none" stroke="#c2a278"
+          stroke-width="1.5" />
+        <!-- Body -->
+        <rect x="33" y="65" width="34" height="60" rx="4" fill="none" stroke="#c2a278" stroke-width="1.5" />
+        <!-- Inner glow panels -->
+        <rect x="36" y="68" width="10" height="54" rx="2" fill="#c2a278" opacity="0.1" />
+        <rect x="49" y="68" width="10" height="54" rx="2" fill="#c2a278" opacity="0.1" />
+        <rect x="36" y="68" width="28" height="54" rx="2" fill="none" stroke="#c2a278" stroke-width="0.5"
+          opacity="0.3" />
+        <!-- Bottom cap -->
+        <path d="M30 125 L70 125 L65 135 L35 135 Z" fill="#c2a278" />
+        <!-- Flame glow hint -->
+        <ellipse cx="50" cy="96" rx="8" ry="14" fill="#c2a278" opacity="0.08" />
+        <ellipse cx="50" cy="96" rx="4" ry="8" fill="#c2a278" opacity="0.12" />
+        <!-- Bottom pendant -->
+        <line x1="50" y1="135" x2="50" y2="148" stroke="#c2a278" stroke-width="1.5" />
+        <polygon points="50,148 55,158 45,158" fill="#c2a278" opacity="0.7" />
+      </svg>
+    </div>
+
+    <!-- Main Footer Content -->
+    <div class="max-w-7xl mx-auto px-6 py-16 relative z-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+
+        <!-- ====== RIGHT: Brand ====== -->
+        <div class="text-right reveal">
+          <!-- Logo -->
+          <div class="flex items-center gap-3 justify-end mb-4">
+            <div class="flex flex-col leading-tight text-right">
+              <span class="font-reem text-brand-gold text-xl font-bold">الماريونيت</span>
+              <span class="text-brand-gold3 text-[9px] tracking-widest uppercase font-cairo">AL MARIONETTE</span>
+            </div>
+            <div class="w-10 h-10">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <circle cx="20" cy="8" r="4" stroke="#c2a278" stroke-width="1.5" />
+                <line x1="20" y1="12" x2="20" y2="20" stroke="#c2a278" stroke-width="1.2" />
+                <line x1="20" y1="16" x2="12" y2="22" stroke="#c2a278" stroke-width="1" />
+                <line x1="20" y1="16" x2="28" y2="22" stroke="#c2a278" stroke-width="1" />
+                <line x1="20" y1="20" x2="14" y2="30" stroke="#c2a278" stroke-width="1" />
+                <line x1="20" y1="20" x2="26" y2="30" stroke="#c2a278" stroke-width="1" />
+                <circle cx="12" cy="22" r="2" fill="#c2a278" opacity="0.7" />
+                <circle cx="28" cy="22" r="2" fill="#c2a278" opacity="0.7" />
+                <circle cx="14" cy="30" r="2" fill="#c2a278" opacity="0.6" />
+                <circle cx="26" cy="30" r="2" fill="#c2a278" opacity="0.6" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Slogan -->
+          <p class="font-amiri text-brand-gold/70 text-base italic mb-6 leading-relaxed">
+            تراث يتجدد بروح مصرية
+          </p>
+
+          <!-- Gold line -->
+          <div class="flex items-center gap-2 justify-end mb-6">
+            <div class="h-px w-16 bg-gradient-to-l from-brand-gold/40 to-transparent"></div>
+            <span class="text-brand-gold/40 text-xs">⁕</span>
+          </div>
+
+          <!-- Social Icons -->
+          <div class="flex items-center gap-3 justify-end">
+            <a href="https://www.instagram.com/engyahmed22_/" target="_blank" rel="noopener noreferrer"
+              class="social-circle" aria-label="إنستغرام">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/share/17fv7112N9/" target="_blank" rel="noopener noreferrer"
+              class="social-circle" aria-label="فيسبوك">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- ====== CENTER: Quick Links ====== -->
+        <div class="text-center reveal reveal-delay-1">
+          <h4 class="font-reem text-brand-gold font-bold text-base mb-6 relative inline-block">
+            روابط سريعة
+            <span
+              class="absolute -bottom-2 right-0 left-0 h-px bg-gradient-to-r from-transparent via-brand-gold/40 to-transparent"></span>
+          </h4>
+          <nav class="flex flex-col items-center gap-3">
+            <a href="#home" class="footer-link">الرئيسية</a>
+            <a href="#about" class="footer-link">من نحن</a>
+            <a href="menu.html" class="footer-link">قائمة الأطباق</a>
+            <a href="#offers" class="footer-link">عروضنا</a>
+            <a href="#orders" class="footer-link">الطلبات</a>
+          </nav>
+        </div>
+
+        <!-- ====== LEFT: Contact ====== -->
+        <div class="text-right md:text-left reveal reveal-delay-2">
+          <h4 class="font-reem text-brand-gold font-bold text-base mb-6 relative inline-block">
+            تواصل معنا
+            <span
+              class="absolute -bottom-2 right-0 left-0 h-px bg-gradient-to-r from-transparent via-brand-gold/40 to-transparent"></span>
+          </h4>
+          <div class="space-y-4">
+            <a href="https://maps.google.com/?q=Cairo,Egypt" target="_blank"
+              class="flex items-start gap-3 text-brand-gold/60 hover:text-brand-gold transition-colors group justify-end md:justify-start">
+              <span class="font-cairo text-sm leading-relaxed text-right md:text-left order-2 md:order-2">القاهرة،
+                مصر</span>
+              <div
+                class="w-7 h-7 rounded-full border border-brand-gold/20 flex items-center justify-center flex-shrink-0 group-hover:border-brand-gold/50 group-hover:bg-brand-gold/5 transition-all order-1 md:order-1">
+                <i class="fa-solid fa-location-dot text-[10px]"></i>
+              </div>
+            </a>
+            <a href="mailto:info@almarionette.com"
+              class="flex items-center gap-3 text-brand-gold/60 hover:text-brand-gold transition-colors group justify-end md:justify-start">
+              <span class="font-cairo text-sm order-2 md:order-2">info@almarionette.com</span>
+              <div
+                class="w-7 h-7 rounded-full border border-brand-gold/20 flex items-center justify-center flex-shrink-0 group-hover:border-brand-gold/50 group-hover:bg-brand-gold/5 transition-all order-1 md:order-1">
+                <i class="fa-solid fa-envelope text-[10px]"></i>
+              </div>
+            </a>
+          </div>
+
+          <!-- Opening hours mini-widget -->
+          <div class="mt-6 pt-6 border-t border-brand-gold/10">
+            <p class="text-brand-gold/40 font-cairo text-xs mb-2 text-right md:text-left">ساعات العمل</p>
+            <p class="text-white/50 font-cairo text-xs text-right md:text-left">يومياً: ١٢:٠٠ ظهراً – ١١:٠٠ مساءً</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Copyright Bar -->
+    <div class="border-t border-brand-gold/10 relative z-10">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+        <p class="font-cairo text-brand-gold/40 text-xs text-center">
+          جميع الحقوق محفوظة &copy; 2023 الماريونيت
+        </p>
+        <p class="font-cairo text-brand-gold/25 text-[10px] text-center" dir="ltr">
+          AL MARIONETTE Restaurant · Cairo, Egypt
+        </p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================ -->
+  <!--  JAVASCRIPT                                                  -->
+  <!-- ============================================================ -->
+  <script>
+    /* ===== NAVBAR SCROLL EFFECT ===== */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    /* ===== MOBILE MENU TOGGLE ===== */
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      const icon = mobileMenuBtn.querySelector('i');
+      icon.classList.toggle('fa-bars');
+      icon.classList.toggle('fa-xmark');
+    });
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        const icon = mobileMenuBtn.querySelector('i');
+        icon.classList.add('fa-bars');
+        icon.classList.remove('fa-xmark');
+      });
+    });
+
+    /* ===== ACTIVE NAV LINK ===== */
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = document.querySelectorAll('section[id]');
+    const observerOpts = { rootMargin: '-40% 0px -40% 0px', threshold: 0 };
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === '#' + entry.target.id) {
+              link.classList.add('active');
+            }
+          });
+        }
+      });
+    }, observerOpts);
+    sections.forEach(sec => sectionObserver.observe(sec));
+
+    /* ===== HERO CAROUSEL ===== */
+    const track = document.getElementById('carousel-track');
+    const dots = document.querySelectorAll('.carousel-dot');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+    let current = 0;
+    const total = 4;
+    let autoplay;
+
+    function goTo(index) {
+      current = (index + total) % total;
+      track.style.transform = `translateX(${current * 100}%)`;
+      dots.forEach((d, i) => {
+        d.classList.toggle('active', i === current);
+        d.setAttribute('aria-selected', i === current ? 'true' : 'false');
+      });
+    }
+
+    prevBtn.addEventListener('click', () => { goTo(current - 1); resetAutoplay(); });
+    nextBtn.addEventListener('click', () => { goTo(current + 1); resetAutoplay(); });
+    dots.forEach(dot => {
+      dot.addEventListener('click', () => { goTo(+dot.dataset.index); resetAutoplay(); });
+    });
+
+    function startAutoplay() {
+      autoplay = setInterval(() => goTo(current + 1), 4500);
+    }
+    function resetAutoplay() {
+      clearInterval(autoplay);
+      startAutoplay();
+    }
+    startAutoplay();
+
+    // Touch / swipe support
+    let touchStartX = 0;
+    track.parentElement.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+    track.parentElement.addEventListener('touchend', e => {
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) > 40) {
+        dx > 0 ? goTo(current - 1) : goTo(current + 1);
+        resetAutoplay();
+      }
+    });
+
+    /* ===== SCROLL REVEAL ===== */
+    const reveals = document.querySelectorAll('.reveal');
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => revealObs.observe(el));
+
+    /* ===== REAL PLAY BUTTON & VIDEO CONTROL ===== */
+    const videoContainer = document.getElementById('video-container');
+    const playBtn = document.getElementById('play-btn');
+    const mainVideo = document.getElementById('main-video');
+    const videoPlaceholder = document.getElementById('video-placeholder');
+
+    function startPlayingVideo() {
+      videoPlaceholder.classList.add('opacity-0');
+      setTimeout(() => {
+        videoPlaceholder.classList.add('hidden');
+        mainVideo.classList.remove('hidden');
+        mainVideo.setAttribute('controls', 'true');
+        mainVideo.play();
+      }, 300);
+    }
+
+    playBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      startPlayingVideo();
+    });
+
+    videoContainer.addEventListener('click', () => {
+      if (mainVideo.classList.contains('hidden')) {
+        startPlayingVideo();
+      }
+    });
+
+    /* ===== SMOOTH ANCHOR SCROLL ===== */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = 70; // navbar height
+          const targetY = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top: targetY, behavior: 'smooth' });
+        }
+      });
+    });
+
+    /* ===== COUNTER ANIMATION ===== */
+    function animateCounter(el, target, suffix = '') {
+      let start = 0;
+      const duration = 1800;
+      const step = (timestamp) => {
+        if (!start) start = timestamp;
+        const progress = Math.min((timestamp - start) / duration, 1);
+        const val = Math.floor(progress * target);
+        el.textContent = '+' + val + suffix;
+        if (progress < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }
+
+    /* ===== DISH CARD RIPPLE EFFECT ===== */
+    document.querySelectorAll('.dish-card').forEach(card => {
+      card.addEventListener('click', function (e) {
+        const ripple = document.createElement('span');
+        const rect = card.getBoundingClientRect();
+        ripple.style.cssText = `
+        position:absolute; border-radius:50%;
+        background:rgba(194,162,120,0.15);
+        width:10px; height:10px;
+        top:${e.clientY - rect.top}px;
+        left:${e.clientX - rect.left}px;
+        transform:translate(-50%,-50%) scale(0);
+        animation: ripple-anim 0.6s ease-out forwards;
+        pointer-events:none; z-index:99;
+      `;
+        card.style.position = 'relative';
+        card.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 700);
+      });
+    });
+
+    // Inject ripple keyframes
+    const rippleStyle = document.createElement('style');
+    rippleStyle.textContent = `
+    @keyframes ripple-anim {
+      to { transform: translate(-50%,-50%) scale(30); opacity:0; }
+    }
+  `;
+    document.head.appendChild(rippleStyle);
+  </script>
+
+</body>
+
+</html>
