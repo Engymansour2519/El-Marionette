@@ -136,15 +136,22 @@
 
       <div class="text-center mb-8">
         <h2 class="font-reem text-brand-dark font-bold text-2xl mb-2">فيديو التحضير</h2>
-        <div class="wing-deco text-brand-gold3 text-sm">جاري التصوير في مطبخنا</div>
+        <div class="wing-deco text-brand-gold3 text-sm">شاهد الخطوات في مطبخنا</div>
       </div>
 
-      <div class="relative rounded-2xl overflow-hidden shadow-card" style="aspect-ratio:16/9;">
-        <img src="grapegrilledmeat.png" alt="مشاوي على الفحم بدبس العنب" class="img-cover" />
-        <div class="video-soon">
-          <span class="icon-ring"><i class="fa-solid fa-video"></i></span>
-          <span class="label">قريباً</span>
-          <span class="note">سيُنشر فيديو الخطوات كاملاً قريباً — تابع الوصفة المكتوبة بالأسفل</span>
+      <div class="relative rounded-2xl overflow-hidden shadow-card cursor-pointer group" style="aspect-ratio:16/9;" id="video-container">
+        <video id="main-video" class="absolute inset-0 w-full h-full object-cover hidden"
+          src="grapegrilledmeat.mp4" poster="grapegrilledmeat.png" preload="metadata" playsinline></video>
+
+        <div id="video-placeholder" class="absolute inset-0 transition-opacity duration-300">
+          <img src="grapegrilledmeat.png" alt="مشاوي على الفحم بدبس العنب"
+            class="img-cover transition-transform duration-700 group-hover:scale-105" />
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/70 via-brand-dark/20 to-transparent"></div>
+          <div class="absolute inset-0 flex items-center justify-center">
+            <div class="play-btn relative" role="button" tabindex="0" aria-label="تشغيل الفيديو" id="play-btn">
+              <i class="fa-solid fa-play text-brand-burgundy text-xl mr-[-2px]"></i>
+            </div>
+          </div>
         </div>
       </div>
     </div>
