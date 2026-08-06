@@ -1,7 +1,11 @@
-# Local 4K master of the recipe video (56 MB). The site uses the compressed
-# honeyandnutsmeat.mp4 instead; keep the master off GitHub.
+# High-res / uncompressed video masters. The site uses the compressed
+# web versions instead; keep the masters off GitHub.
 honeyandnutsmeat-original-4k.mp4
 grapegrilledmeat-original-hevc.mp4
+fruitymeat-original.mp4
+
+# Raw phone source clips
+WhatsApp Video*.mp4
 
 # OS / editor noise
 Thumbs.db
