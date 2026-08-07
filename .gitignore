@@ -7,13 +7,13 @@ fruitymeat-original.mp4
 # Raw phone source clips
 WhatsApp Video*.mp4
 
+# Original raster photos - the site serves the optimized .webp versions
+*.png
+*.jpg
+*.jpeg
+
 # OS / editor noise
 Thumbs.db
 desktop.ini
 .DS_Store
 .vscode/
-
-# Original raster photos - the site serves the optimized .webp versions
-*.png
-*.jpg
-*.jpeg
